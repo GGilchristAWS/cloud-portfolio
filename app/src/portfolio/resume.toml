@@ -4,68 +4,69 @@
 
 [profile]
 name = "Geoffrey Gilchrist"
-title = "Senior Cloud Infrastructure Engineer · Cloud Operations · Solutions Architect"
+title = "Senior Cloud Infrastructure Engineer · Solutions Engineer"
 email = "geomod87@gmail.com"
 linkedin = "https://www.linkedin.com/in/geoffrey-gilchrist"
 summary = """
-Cloud infrastructure engineer with 15+ years of experience designing, automating, and \
-supporting enterprise infrastructure across AWS, Azure, and hybrid environments. I enjoy \
-solving complex technical problems, improving reliability through automation, and helping \
-teams build secure, scalable systems."""
+Cloud infrastructure engineer with 15+ years building, running and recovering enterprise \
+infrastructure across AWS, Azure and hybrid Windows, Linux and VMware estates, starting in \
+enterprise pre-sales. At AWS, technical lead and trusted adviser to Fortune 500 customers, from \
+hands-on engineers to executive war rooms, with 1,300+ business-critical cases resolved."""
 
 [[experience]]
 title = "Cloud Support Engineer"
 company = "Amazon Web Services"
-dates = "2022–Present"
+dates = "Jun 2022–Present"
 highlights = [
-  "Provide technical leadership and operational guidance for AWS Enterprise Support customers running large-scale production workloads.",
-  "Partner with AWS service teams to identify product defects and improve EC2, Systems Manager, Security Hub, and Image Builder.",
-  "Serve as a trusted technical advisor for Fortune 500 and enterprise customers operating business-critical AWS environments.",
-  "Developed and deployed internal security software distributed across thousands of AWS-managed endpoints, improving the organization's overall security posture.",
-  "Selected as Voice of the Engineer (VOTE) Lead and member of the Engineer Advisory Board, strengthening collaboration between engineering leadership and frontline engineers.",
-  "Mentored newly hired engineers and engineers transitioning into AWS Escalation/Support Operations.",
+  "Technical lead for Enterprise Support customers' business-critical production workloads on EC2, Windows Server, Systems Manager, IAM and migration and DR services; 1,300+ cases resolved over chat, phone and multi-party calls.",
+  "Turned customer problems into product fixes: reproduced a Systems Manager Fleet Manager failure across agent and OS versions, leading to an emergency service deployment; traced a Systems Manager console defect to a fix in every commercial region; diagnosed defects in a Security Hub remediation solution and gave the customer a verified fix the same day.",
+  "Received a Technical Excellence Award from the account team for three days of live migration support for a global financial-data customer.",
+  "Built and deployed internal security software to 10,000+ Windows and Mac endpoints; wrote the proposal and threat model and passed application security review.",
+  "Wrote engineer knowledge-base methods from live cases (IMDSv2 migration, EC2Launch v2 with EC2 Image Builder, Fleet Manager RDP) and corrected AWS documentation.",
+  "Mentored 6+ new and transitioning engineers; selected as Voice of the Engineer (VOTE) Lead and Engineer Advisory Board member.",
 ]
 engagements = [
-  { who = "Major US airline", what = "Assisted recovery during the global CrowdStrike outage, helping restore critical production infrastructure." },
+  { who = "Major US airline", what = "On the executive war-room call during the global CrowdStrike outage, helped lead the customer's technical staff through recovery, restoring critical production." },
   { who = "Major US airline", what = "Guided recovery during a regional AWS service disruption affecting production workloads." },
-  { who = "US federal science mission", what = "Advised engineering teams on cryptography vulnerability remediation and secure infrastructure implementation." },
-  { who = "Two large US financial institutions", what = "Supported planning and execution of large-scale AWS cloud migrations." },
+  { who = "US federal science mission", what = "Advised engineering teams on remediating cryptography vulnerabilities." },
+  { who = "Two large US financial institutions", what = "Supported large AWS migrations, right-sizing their staging and replication servers and environments." },
 ]
 
 [[experience]]
 title = "Systems Engineer"
 company = "Digimarc"
-dates = "2019–2022"
+dates = "Oct 2019–Jun 2022"
 highlights = [
-  "Managed Windows Failover Clusters, Rubrik disaster recovery, and Linux patching and maintenance.",
+  "Owned all on-premises and cloud infrastructure across 100+ servers, including air-gapped, segmented networks.",
+  "Protected multiple terabytes with Rubrik replicated backup and disaster recovery; ran Windows failover clusters and Linux patching.",
   "Designed Azure Stack HCI clusters and hybrid infrastructure.",
-  "Implemented an organization-wide observability platform (LogicMonitor, Datadog) for better insight into running workloads.",
+  "Implemented organization-wide observability with LogicMonitor and Datadog across all IT.",
   "Extended on-premises services with Azure App Proxy and SSO/MFA, enabling remote work without a VPN.",
 ]
 
 [[experience]]
 title = "Systems Administrator"
 company = "Milestone Systems"
-dates = "2015–2019"
+dates = "Feb 2015–Oct 2019"
 highlights = [
-  "Managed VMware, Hyper-V, SAN storage, networking, Office 365, Active Directory, and enterprise backups.",
-  "Led disaster recovery and infrastructure modernization initiatives.",
+  "Ran all IT for the US headquarters: dozens of servers on VMware and Hyper-V, SAN storage, L3 switching, firewalls, Office 365 and Active Directory.",
+  "Led disaster recovery and infrastructure modernization, protecting multiple terabytes with replicated backups and an offsite replica.",
 ]
 
 [[experience]]
 title = "Systems Administrator"
 company = "Building Champions"
-dates = "2013–2015"
+dates = "Dec 2013–Feb 2015"
 highlights = [
-  "Managed Windows Server, Hyper-V, SQL Server, Exchange, and networking.",
+  "Ran full IT: Windows Server, Hyper-V, on-premises Exchange and networking; wrote SQL Server reporting queries.",
 ]
 
 [[experience]]
 title = "Enterprise Sales Engineer"
 company = "Symantec"
-dates = "2009–2010"
+dates = "Jan 2009–Sep 2010"
 highlights = [
-  "Delivered enterprise solution demonstrations, proof-of-concept implementations, and technical consulting.",
+  "Ran technical pre-sales for enterprise customers: product demonstrations, proofs of concept, compatibility assessments and upgrade paths.",
 ]
 
 [[skills]]
@@ -77,6 +78,7 @@ area = "AWS Services"
 items = [
   "EC2", "ECS Fargate", "ECR", "IAM", "IAM Identity Center", "Organizations & SCPs",
   "ELB/ALB", "EBS", "S3", "Route 53", "ACM", "Systems Manager (SSM)",
+  "EC2 Image Builder", "Security Hub", "CloudFront", "Lambda",
   "CloudFormation", "CloudWatch", "Migration Services",
 ]
 
@@ -86,11 +88,11 @@ items = ["Terraform", "CloudFormation", "GitHub Actions", "CI/CD", "Docker", "Po
 
 [[skills]]
 area = "Infrastructure"
-items = ["Windows Server", "Linux", "VMware", "Hyper-V", "Azure Stack HCI"]
+items = ["Windows Server", "Failover Clusters", "Linux", "VMware", "Hyper-V", "Azure Stack HCI"]
 
 [[skills]]
 area = "Monitoring & Observability"
-items = ["CloudWatch", "Grafana", "Prometheus", "LogicMonitor", "Datadog"]
+items = ["CloudWatch", "Grafana", "Prometheus", "OpenTelemetry", "LogicMonitor", "Datadog"]
 
 [[skills]]
 area = "Identity & Security"
